@@ -67,6 +67,11 @@ public class AndroidAdMobBanner extends AndroidAdMob
         mViewGroup = (ViewGroup)mActivityInstance.getWindow().getDecorView().findViewById(android.R.id.content);
     }
 
+    public boolean isBannerLoaded()
+    {
+        return mBannerLoaded;
+    }
+
     public BannerSize getPixelsSize()
     {
         return mBannerPixelsSize;

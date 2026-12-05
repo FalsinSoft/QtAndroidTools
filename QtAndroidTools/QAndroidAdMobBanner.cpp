@@ -113,6 +113,16 @@ bool QAndroidAdMobBanner::reload()
     return false;
 }
 
+bool QAndroidAdMobBanner::isBannerLoaded() const
+{
+    if(m_javaAdMobBanner.isValid())
+    {
+        return m_javaAdMobBanner.callMethod<jboolean>("isBannerLoaded");
+    }
+
+    return false;
+}
+
 const QString& QAndroidAdMobBanner::getUnitId() const
 {
     return m_unitId;

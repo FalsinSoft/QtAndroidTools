@@ -36,6 +36,7 @@ class QAndroidAdMobBanner : public QQuickItem
     Q_PROPERTY(bool nonPersonalizedAds READ getNonPersonalizedAds WRITE setNonPersonalizedAds)
     Q_PROPERTY(bool trackMovement READ getTrackMovement WRITE setTrackMovement)
     Q_PROPERTY(int inlineAdaptiveBannerMaxHeight READ getInlineAdaptiveBannerMaxHeight WRITE setInlineAdaptiveBannerMaxHeight)
+    Q_PROPERTY(bool isBannerLoaded READ isBannerLoaded)
     QML_NAMED_ELEMENT(QtAndroidAdMobBanner)
     Q_OBJECT
 
@@ -86,6 +87,7 @@ public:
     void setNonPersonalizedAds(bool npa);
     bool getTrackMovement() const;
     void setTrackMovement(bool trackEnabled);
+    bool isBannerLoaded() const;
 
     static const QMap<int, QAndroidAdMobBanner*>& instances();
 
